@@ -15,7 +15,6 @@ phases:
             - echo building the app...
             - npm run build
 artifacts:
-    files:
-        - "**/*"
-    discard-paths: no
-    base-directory: build
+  files:
+    - '**/*'
+  base-directory: dist
