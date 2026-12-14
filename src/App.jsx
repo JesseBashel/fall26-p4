@@ -15,7 +15,7 @@ function App() {
             setMessage(e.target.value)
           }
         />
-        onChange={function(event) {
+        {function(event) {
           setMessage(event.target.value);
         }}
       </section>
